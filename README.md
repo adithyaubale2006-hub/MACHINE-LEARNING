@@ -1,4 +1,4 @@
-Alright — I’ll give you a clean, professional **README.md** you can directly paste into your GitHub repo for your **Machine Learning notebook**.
+
 
 ---
 
